@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Sexy & Modern Palette: Deep Space & Neon -->
+    <color name="primary">#7C3AED</color> <!-- Strong Violet -->
+    <color name="primary_variant">#6D28D9</color>
+    <color name="primary_dark">#5B21B6</color>
+    <color name="onPrimary">#FFFFFF</color>
+
+    <color name="secondary">#EC4899</color> <!-- Pinkish Accent -->
+    <color name="secondary_variant">#DB2777</color>
+    <color name="onSecondary">#FFFFFF</color>
+
+    <color name="accent_cyan">#06B6D4</color>
+    <color name="accent_emerald">#10B981</color>
+    <color name="accent_rose">#F43F5E</color>
+    <color name="accent_blue">#3B82F6</color>
+    <color name="accent_red">#EF4444</color>
+
+    <!-- Backgrounds with a hint of tint -->
+    <color name="background">#FDFCFE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_bg">#FFFFFF</color>
+
+    <!-- Text: High contrast for readability -->
+    <color name="text_main">#1E1B4B</color> <!-- Very Dark Indigo -->
+    <color name="text_sub">#6366F1</color>  <!-- Indigo Blue -->
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- Gradients -->
+    <color name="grad_start">#7C3AED</color>
+    <color name="grad_end">#EC4899</color>
+
+    <!-- Overlay / Glassmorphism -->
+    <color name="glass_white">#BCFFFFFF</color>
+    <color name="divider">#F1F5F9</color>
+
+    <!-- Heat Map & Charts -->
+    <color name="heat_map_empty">#F1F5F9</color>
+</resources>
